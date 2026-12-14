@@ -1,7 +1,0 @@
-﻿  Canvas.cpp
-  MyCanvas.cpp
-C:\Users\sridh\Downloads\Assignment\Assignment\Assignment\Assignment\Assignment\MyCanvas.cpp(232,57): warning C4100: 'y': unreferenced parameter
-C:\Users\sridh\Downloads\Assignment\Assignment\Assignment\Assignment\Assignment\MyCanvas.cpp(232,50): warning C4100: 'x': unreferenced parameter
-  main.cpp
-  Generating Code...
-  Assignment.vcxproj -> C:\Users\sridh\Downloads\Assignment\Assignment\Assignment\Assignment\Debug\Assignment.exe
